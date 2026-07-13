@@ -1,0 +1,5 @@
+﻿"Name","Min Width","Max Width","Columns","Gutter","Margin","Note"
+"Mobile","360px","767px","4","16px","16px","4 Column Grid"
+"Tablet","768px","1023px","8","16px","24px","8 Column Grid"
+"PC (Nav)","1024px","1279px","12","20px","32px","12 Column Grid"
+"PC (Desktop)","1280px","∞","12","20px","40px","12 Column Grid, max-width 1280px"
