@@ -1,8 +1,7 @@
-@import './index.css';
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import './font.css';
+@import 'tailwindcss';
+@config '../../tailwind.config.ts';
+@import './theme.css';
 
 @layer base {
   html {
@@ -19,8 +18,5 @@
       'Noto Sans KR',
       'Malgun Gothic',
       sans-serif;
-  }
-  body {
-    @apply bg-background text-label;
   }
 }

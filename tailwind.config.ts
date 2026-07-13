@@ -94,40 +94,7 @@ const semantic = {
   },
 };
 
-// ── Semantic Colors (theme.css CSS 변수 기반, 다크모드 대응) ────
-// theme.css의 :root / .dark 변수를 유틸리티 클래스로 노출합니다.
-const themeVars = {
-  background: { DEFAULT: "var(--background)", plain: "var(--background)" },
-  foreground: "var(--foreground)",
-  card: { DEFAULT: "var(--card)", foreground: "var(--card-foreground)" },
-  popover: { DEFAULT: "var(--popover)", foreground: "var(--popover-foreground)" },
-  primary: { DEFAULT: "var(--primary)", foreground: "var(--primary-foreground)" },
-  secondary: { DEFAULT: "var(--secondary)", foreground: "var(--secondary-foreground)" },
-  muted: { DEFAULT: "var(--muted)", foreground: "var(--muted-foreground)" },
-  accent: { DEFAULT: "var(--accent)", foreground: "var(--accent-foreground)" },
-  destructive: { DEFAULT: "var(--destructive)", foreground: "var(--destructive-foreground)" },
-  border: "var(--border)",
-  input: { DEFAULT: "var(--input)", background: "var(--input-background)" },
-  "switch-background": "var(--switch-background)",
-  ring: "var(--ring)",
-  chart: {
-    1: "var(--chart-1)", 2: "var(--chart-2)", 3: "var(--chart-3)",
-    4: "var(--chart-4)", 5: "var(--chart-5)",
-  },
-  sidebar: {
-    DEFAULT: "var(--sidebar)",
-    foreground: "var(--sidebar-foreground)",
-    primary: "var(--sidebar-primary)",
-    "primary-foreground": "var(--sidebar-primary-foreground)",
-    accent: "var(--sidebar-accent)",
-    "accent-foreground": "var(--sidebar-accent-foreground)",
-    border: "var(--sidebar-border)",
-    ring: "var(--sidebar-ring)",
-  },
-};
-
 const config: Config = {
-  darkMode: "class",
   content: [
     "./src/app/**/*.{ts,tsx}",
     "./src/components/**/*.{ts,tsx}",
@@ -142,7 +109,7 @@ const config: Config = {
       desktop: "1280px", // 12 col / gutter 20 / margin 40, max 1280
     },
     extend: {
-      colors: { ...primitive, ...semantic, ...themeVars },
+      colors: { ...primitive, ...semantic },
 
       // ── Typography (crema_typography.csv) — text-* ───────────
       fontSize: {

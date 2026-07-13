@@ -35,7 +35,8 @@ export default function Home() {
         <Sidebar page={page} onChange={setPage} />
 
         <main className='flex-1 overflow-y-auto'>
-          <div className='max-w-4xl mx-auto px-8 py-8'>{pages[page]}</div>
+          {/* max-w-4xl은 crema spacing 토큰(4xl=52px)과 충돌하므로 원래 값(56rem)을 직접 지정 */}
+          <div className='max-w-[56rem] mx-auto px-8 py-8'>{pages[page]}</div>
         </main>
       </div>
     </div>
