@@ -1,0 +1,191 @@
+:root {
+  --font-size: 14px;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --background: #ffffff;
+  --foreground: #1c1c1c;
+  --card: #ffffff;
+  --card-foreground: #1c1c1c;
+  --popover: #ffffff;
+  --popover-foreground: #1c1c1c;
+  --primary: #e55a2b;
+  --primary-foreground: #ffffff;
+  --secondary: #595959;
+  --secondary-foreground: #ffffff;
+  --muted: #efefef;
+  --muted-foreground: #8c8c8c;
+  --accent: #fae0d5;
+  --accent-foreground: #b83a16;
+  --destructive: #e53b3b;
+  --destructive-foreground: #ffffff;
+  --border: #dcdcdc;
+  --input: transparent;
+  --input-background: #efefef;
+  --switch-background: #c7c7c7;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #e55a2b;
+  /* Crema Primitive Tokens */
+  --gray-900: #1c1c1c;
+  --gray-800: #3d3d3d;
+  --gray-700: #595959;
+  --gray-600: #6e6e6e;
+  --gray-500: #8c8c8c;
+  --gray-400: #adadad;
+  --gray-300: #c7c7c7;
+  --gray-200: #dcdcdc;
+  --gray-100: #efefef;
+  --gray-50: #f7f7f7;
+  --orange-900: #6b1e07;
+  --orange-800: #8e2a0d;
+  --orange-700: #b83a16;
+  --orange-600: #d14721;
+  --orange-500: #e55a2b;
+  --orange-400: #ec7a55;
+  --orange-300: #f2a080;
+  --orange-200: #f6c4ad;
+  --orange-100: #fae0d5;
+  --orange-50: #fdf3ee;
+  --red-900: #7a0d0d;
+  --red-800: #a01515;
+  --red-700: #be1c1c;
+  --red-600: #d42222;
+  --red-500: #e53b3b;
+  --red-400: #ee6b6b;
+  --red-300: #f49898;
+  --red-200: #f9c3c3;
+  --red-100: #fde9e9;
+  --green-900: #0d4a2e;
+  --green-800: #17663f;
+  --green-700: #1e8750;
+  --green-600: #22a361;
+  --green-500: #2abd70;
+  --green-400: #54cc8e;
+  --green-300: #7ddba9;
+  --green-200: #a8ebc4;
+  --green-100: #d2f5e2;
+  --yellow-900: #7a5600;
+  --yellow-800: #9c6e00;
+  --yellow-700: #bd9400;
+  --yellow-600: #d4ae00;
+  --yellow-500: #edd024;
+  --yellow-400: #f2dc58;
+  --yellow-300: #f5e884;
+  --yellow-200: #f9f2b0;
+  --yellow-100: #fcf8d7;
+  --yellow-50: #fefdf0;
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+/**
+ * Default base styles.
+ * 요소 선택자(명시도 0,0,1)라 Tailwind 유틸리티 클래스(0,1,0)가 항상 우선합니다.
+ */
+
+* {
+  border-color: var(--border);
+  outline-color: color-mix(in srgb, var(--ring) 50%, transparent);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+h1 {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
+
+h2 {
+  font-size: var(--text-xl);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
+
+h3 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
+
+h4 {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
+
+label {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
+
+button {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
+
+input {
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.5;
+}
