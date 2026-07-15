@@ -12,6 +12,7 @@ import { ShapePage } from '@/components/foundation/shape';
 import { ShadowPage } from '@/components/foundation/shadow';
 import { IconPage } from '@/components/foundation/icon';
 import { BreakpointPage } from '@/components/foundation/breakpoint';
+import { AtomsPage } from '@/components/foundation/atoms';
 
 export default function Home() {
   const [page, setPage] = useState<PageKey>('color-primitive');
@@ -25,6 +26,7 @@ export default function Home() {
     shadow: <ShadowPage />,
     icon: <IconPage />,
     breakpoint: <BreakpointPage />,
+    atoms: <AtomsPage />,
   };
 
   return (
@@ -35,7 +37,6 @@ export default function Home() {
         <Sidebar page={page} onChange={setPage} />
 
         <main className='flex-1 overflow-y-auto'>
-          {/* max-w-4xl은 crema spacing 토큰(4xl=52px)과 충돌하므로 원래 값(56rem)을 직접 지정 */}
           <div className='max-w-[56rem] mx-auto px-8 py-8'>{pages[page]}</div>
         </main>
       </div>

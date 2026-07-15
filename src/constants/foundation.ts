@@ -247,9 +247,13 @@ export const BREAKPOINTS = [
 ];
 
 // ── Navigation ────────────────────────────────────────────────────────
-export type PageKey = 'color-primitive' | 'color-semantic' | 'typography' | 'spacing' | 'shape' | 'shadow' | 'icon' | 'breakpoint';
+export type PageKey = 'color-primitive' | 'color-semantic' | 'typography' | 'spacing' | 'shape' | 'shadow' | 'icon' | 'breakpoint' | 'atoms';
 
-export const NAV_ITEMS: { key: PageKey; label: string; num: string }[] = [
+export type NavItem = { key: PageKey; label: string; num: string };
+
+export const ATOM_NAV_ITEMS: NavItem[] = [{ key: 'atoms', label: 'Atoms', num: '09' }];
+
+export const NAV_ITEMS: NavItem[] = [
   { key: 'color-primitive', label: 'Color Primitive', num: '01' },
   { key: 'color-semantic', label: 'Color Semantic', num: '02' },
   { key: 'typography', label: 'Typography', num: '03' },

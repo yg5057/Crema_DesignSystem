@@ -1,13 +1,13 @@
 'use client';
 
 import { ChevronRight } from 'lucide-react';
-import { NAV_ITEMS, type PageKey } from '@/constants/foundation';
+import { ATOM_NAV_ITEMS, NAV_ITEMS, type NavItem, type PageKey } from '@/constants/foundation';
 
-export function Sidebar({ page, onChange }: { page: PageKey; onChange: (page: PageKey) => void }) {
+function NavGroup({ title, items, page, onChange }: { title: string; items: NavItem[]; page: PageKey; onChange: (page: PageKey) => void }) {
   return (
-    <aside className='w-52 bg-white border-r border-[#EFEFEF] flex-shrink-0 py-4'>
-      <p className='text-[10px] font-semibold text-[#C7C7C7] uppercase tracking-widest px-4 mb-3'>Foundation</p>
-      {NAV_ITEMS.map((item) => (
+    <>
+      <p className='text-[10px] font-semibold text-[#C7C7C7] uppercase tracking-widest px-4 mb-3'>{title}</p>
+      {items.map((item) => (
         <button
           key={item.key}
           onClick={() => onChange(item.key)}
@@ -18,6 +18,16 @@ export function Sidebar({ page, onChange }: { page: PageKey; onChange: (page: Pa
           {page === item.key && <ChevronRight size={12} className='ml-auto text-[#E55A2B]' />}
         </button>
       ))}
+    </>
+  );
+}
+
+export function Sidebar({ page, onChange }: { page: PageKey; onChange: (page: PageKey) => void }) {
+  return (
+    <aside className='w-52 bg-white border-r border-[#EFEFEF] flex-shrink-0 py-4'>
+      <NavGroup title='Foundation' items={NAV_ITEMS} page={page} onChange={onChange} />
+      <div className='my-4 border-t border-[#EFEFEF]' />
+      <NavGroup title='Components' items={ATOM_NAV_ITEMS} page={page} onChange={onChange} />
     </aside>
   );
 }
