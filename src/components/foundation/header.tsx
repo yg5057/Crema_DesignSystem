@@ -1,7 +1,7 @@
 'use client';
 
 import { Download } from 'lucide-react';
-import { ATOM_NAV_ITEMS, NAV_ITEMS, type PageKey } from '@/constants/foundation';
+import { COMPONENT_NAV_ITEMS, NAV_ITEMS, type PageKey } from '@/constants/foundation';
 import { downloadAll } from '@/lib/csv';
 
 export function Header({ page, onChange }: { page: PageKey; onChange: (page: PageKey) => void }) {
@@ -14,7 +14,7 @@ export function Header({ page, onChange }: { page: PageKey; onChange: (page: Pag
         <span className='text-sm font-semibold tracking-tight'>Crema Design System</span>
       </div>
       <div className='flex items-center gap-1 overflow-x-auto'>
-        {[...NAV_ITEMS, ...ATOM_NAV_ITEMS].map((item) => (
+        {[...NAV_ITEMS, ...COMPONENT_NAV_ITEMS].map((item) => (
           <button
             key={item.key}
             onClick={() => onChange(item.key)}

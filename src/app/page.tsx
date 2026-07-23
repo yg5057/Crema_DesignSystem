@@ -13,6 +13,7 @@ import { ShadowPage } from '@/components/foundation/shadow';
 import { IconPage } from '@/components/foundation/icon';
 import { BreakpointPage } from '@/components/foundation/breakpoint';
 import { AtomsPage } from '@/components/foundation/atoms';
+import { MoleculesPage } from '@/components/foundation/molecules';
 
 export default function Home() {
   const [page, setPage] = useState<PageKey>('color-primitive');
@@ -27,6 +28,7 @@ export default function Home() {
     icon: <IconPage />,
     breakpoint: <BreakpointPage />,
     atoms: <AtomsPage />,
+    molecules: <MoleculesPage />,
   };
 
   return (

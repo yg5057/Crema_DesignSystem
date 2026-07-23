@@ -1,7 +1,7 @@
 'use client';
 
 import { ChevronRight } from 'lucide-react';
-import { ATOM_NAV_ITEMS, NAV_ITEMS, type NavItem, type PageKey } from '@/constants/foundation';
+import { COMPONENT_NAV_ITEMS, NAV_ITEMS, type NavItem, type PageKey } from '@/constants/foundation';
 
 function NavGroup({ title, items, page, onChange }: { title: string; items: NavItem[]; page: PageKey; onChange: (page: PageKey) => void }) {
   return (
@@ -27,7 +27,7 @@ export function Sidebar({ page, onChange }: { page: PageKey; onChange: (page: Pa
     <aside className='w-52 bg-white border-r border-[#EFEFEF] flex-shrink-0 py-4'>
       <NavGroup title='Foundation' items={NAV_ITEMS} page={page} onChange={onChange} />
       <div className='my-4 border-t border-[#EFEFEF]' />
-      <NavGroup title='Components' items={ATOM_NAV_ITEMS} page={page} onChange={onChange} />
+      <NavGroup title='Components' items={COMPONENT_NAV_ITEMS} page={page} onChange={onChange} />
     </aside>
   );
 }
