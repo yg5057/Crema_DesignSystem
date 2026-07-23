@@ -257,13 +257,15 @@ export type PageKey =
   | 'icon'
   | 'breakpoint'
   | 'atoms'
-  | 'molecules';
+  | 'molecules'
+  | 'organisms';
 
 export type NavItem = { key: PageKey; label: string; num: string };
 
 export const COMPONENT_NAV_ITEMS: NavItem[] = [
   { key: 'atoms', label: 'Atoms', num: '09' },
   { key: 'molecules', label: 'Molecules', num: '10' },
+  { key: 'organisms', label: 'Organisms', num: '11' },
 ];
 
 export const NAV_ITEMS: NavItem[] = [

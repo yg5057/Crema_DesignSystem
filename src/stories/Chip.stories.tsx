@@ -35,3 +35,13 @@ export const Filter: Story = {
     </div>
   ),
 };
+
+export const Removable: Story = {
+  render: () => (
+    <div className='flex items-center gap-5xs'>
+      <Chip removable selected>텍스트</Chip>
+      <Chip removable>텍스트</Chip>
+      <Chip removable disabled>텍스트</Chip>
+    </div>
+  ),
+};
