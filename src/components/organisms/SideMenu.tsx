@@ -2,8 +2,7 @@
 
 import { HTMLAttributes, ReactNode, useState } from 'react';
 import { ChevronDown, ChevronUp, CircleUserRound } from 'lucide-react';
-import { Divider } from '@/components/atoms';
-import { Button } from '@/components/Button';
+import { Button, Divider } from '@/components/atoms';
 
 export interface SideMenuItem {
   label: string;

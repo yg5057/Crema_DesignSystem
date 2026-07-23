@@ -2,13 +2,14 @@
 
 import { useState } from 'react';
 import { Plus, X } from 'lucide-react';
-import { Button } from '@/components/Button';
+import { Button } from '@/components/atoms';
 import { Chip, Stepper } from '@/components/molecules';
 import {
   CoffeeChatBanner,
   EmptyState,
   Footer,
   Gnb,
+  NotFound,
   ProfileCard,
   ReviewList,
   SideMenu,
@@ -115,6 +116,8 @@ export function OrganismsPage() {
         <Footer className='w-full' />
 
         <EmptyState className='w-full max-w-[560px]' />
+
+        <NotFound className='w-full' />
       </Section>
 
       <Section title='Side Menu' description='프로필 요약과 내비게이션을 제공하는 사이드 영역입니다.'>

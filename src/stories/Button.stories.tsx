@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Plus, X } from 'lucide-react';
-import { Button } from '@/components/Button';
+import { Button } from '@/components/atoms';
 
 const meta: Meta<typeof Button> = {
   title: 'Atoms/Button',

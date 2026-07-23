@@ -143,6 +143,7 @@ const config: Config = {
       },
 
       fontFamily: {
+        dotum: ["HCRDotum", "Pretendard Variable", "Pretendard", "sans-serif"],
         sans: [
           "Pretendard Variable", "Pretendard", "-apple-system",
           "BlinkMacSystemFont", "system-ui", "Roboto",

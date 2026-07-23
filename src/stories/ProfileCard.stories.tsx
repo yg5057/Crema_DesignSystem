@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { ProfileCard } from '@/components/organisms';
-import { Button } from '@/components/Button';
+import { Button } from '@/components/atoms';
 import { Stepper } from '@/components/molecules';
 
 const meta: Meta<typeof ProfileCard> = {

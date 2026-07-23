@@ -1,3 +1,4 @@
+export { Button, type ButtonProps } from './Button';
 export { Badge, type BadgeProps, type BadgeVariant, type BadgeSize, type BadgeShape } from './Badge';
 export { ProgressBar, type ProgressBarProps } from './ProgressBar';
 export { Toggle, type ToggleProps } from './Toggle';

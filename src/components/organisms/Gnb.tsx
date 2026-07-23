@@ -1,9 +1,8 @@
 'use client';
 
 import { HTMLAttributes } from 'react';
-import { Bell, CircleUserRound, Coffee } from 'lucide-react';
-import { Badge } from '@/components/atoms';
-import { Button } from '@/components/Button';
+import { Bell, CircleUserRound } from 'lucide-react';
+import { Badge, Button } from '@/components/atoms';
 
 export interface GnbUser {
   name: string;
@@ -28,9 +27,9 @@ export function Gnb({ user, promo, compact = false, showMenu = true, onLogin, on
   return (
     <header className={`flex h-7xl w-full items-center justify-between border-b-sm border-line-subtler bg-fill-white px-xl ${className}`} {...props}>
       <div className='flex items-center gap-3xs'>
-        <a href='#' className='inline-flex items-center gap-6xs text-label-primary' aria-label='Crema 홈'>
-          <Coffee size={24} aria-hidden />
-          {!compact && <span className='text-title4 italic'>Crema</span>}
+        <a href='#' className='inline-flex items-center gap-5xs' aria-label='Crema 홈'>
+          <img src='/assets/img/Crema_logoSet-08.png' alt='' className='h-2xs w-auto' aria-hidden />
+          {!compact && <img src='/assets/img/Crema_logoSet-10.png' alt='Crema' className='h-3xs w-auto' />}
         </a>
 
         {showMenu && (

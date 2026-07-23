@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Coffee } from 'lucide-react';
-import { Button } from '@/components/Button';
+import { Button } from '@/components/atoms';
 import { ListRow, StarRating } from '@/components/molecules';
 
 const meta: Meta<typeof ListRow> = {

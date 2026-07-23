@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { Coffee, ThumbsUp } from 'lucide-react';
-import { Button } from '@/components/Button';
 import {
   CheckboxGroup,
   Chip,
@@ -24,7 +23,7 @@ import {
   TextArea,
   TextField,
 } from '@/components/molecules';
-import { Badge } from '@/components/atoms';
+import { Badge, Button } from '@/components/atoms';
 import { Section } from './section';
 
 const STATUS_OPTIONS = [

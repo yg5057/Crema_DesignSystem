@@ -41,7 +41,7 @@ export default function Home() {
         <Sidebar page={page} onChange={setPage} />
 
         <main className='flex-1 overflow-y-auto'>
-          <div className='max-w-[56rem] mx-auto px-8 py-8'>{pages[page]}</div>
+          <div className='max-w-[80rem] mx-auto px-8 py-8'>{pages[page]}</div>
         </main>
       </div>
     </div>
