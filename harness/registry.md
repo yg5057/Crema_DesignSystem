@@ -56,7 +56,7 @@ Figma 파일 [Foundation / Components](https://www.figma.com/design/VYXpeic3ppeb
 | 목적 | PC | Mobile | 활용 |
 |---|---|---|---|
 | 홈 / 랜딩 | `1:25417` | `1:60412` | Gnb, 검색창, 태그 및 섹션 레이아웃. 검색 섹션 `1:25423` / `1:60418`은 `Patterns/HomeSearch`로 변환 |
-| 선배 찾기 | `1:26226` | `1:60625` | Gnb, 입력, 필터, ProfileCard, Pagination |
+| 선배 찾기 | `1:26226` | `1:60625` | `/mentors`, `Pages/MentorSearch`; Gnb, SearchInput, SideMenu, ProfileCard listing, Select, Pagination, Footer. 모바일 필터 `1:61712`, `1:61753` |
 | 모달 | `1:26215` | `1:63924` | 인증 완료 및 커피챗 미등록 모달, `Organisms/Modal` 스토리 |
 | 대시보드 | `1:25686` | `1:59369` | 프로필, 통계, 커피챗 목록, 모바일 레이아웃 |
 

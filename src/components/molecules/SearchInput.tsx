@@ -1,6 +1,6 @@
 'use client';
 
-import { InputHTMLAttributes, forwardRef } from 'react';
+import { InputHTMLAttributes, ReactNode, forwardRef } from 'react';
 import { Search } from 'lucide-react';
 
 export interface SearchInputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'size' | 'type'> {
@@ -8,14 +8,15 @@ export interface SearchInputProps extends Omit<InputHTMLAttributes<HTMLInputElem
   shape?: 'pill' | 'bar';
   /** pill 전용 톤: gray(회색 채움) / white(흰 배경 + 테두리) */
   tone?: 'gray' | 'white';
+  searchIcon?: ReactNode;
 }
 
 export const SearchInput = forwardRef<HTMLInputElement, SearchInputProps>(
-  ({ shape = 'pill', tone = 'gray', className = '', ...props }, ref) => {
+  ({ shape = 'pill', tone = 'gray', searchIcon, className = '', ...props }, ref) => {
     if (shape === 'bar') {
       return (
         <label className={`flex h-3xl w-full items-center gap-5xs rounded-xs bg-fill-input-gray px-3xs ${className}`}>
-          <Search size={18} className='shrink-0 text-label-subtle' />
+          {searchIcon ?? <Search size={18} className='shrink-0 text-label-subtle' />}
           <input
             ref={ref}
             type='search'
@@ -38,7 +39,7 @@ export const SearchInput = forwardRef<HTMLInputElement, SearchInputProps>(
           className='h-full w-full bg-transparent text-label4-medium text-label-deep outline-none placeholder:text-label-subtler'
           {...props}
         />
-        <Search size={16} className='shrink-0 text-label-subtle' />
+        {searchIcon ?? <Search size={16} className='shrink-0 text-label-subtle' />}
       </label>
     );
   },

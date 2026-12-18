@@ -73,6 +73,7 @@ function MenuItemButton({ item }: { item: SideMenuItem }) {
     <button
       type='button'
       onClick={item.onClick}
+      aria-pressed={item.active}
       className={`rounded-2xs px-4xs py-6xs text-left text-label4-medium transition-colors hover:bg-fill-footer-gray ${
         item.active ? 'text-label-primary' : 'text-label-subtle'
       }`}
@@ -98,10 +99,11 @@ export interface SideMenuCollapsibleProps extends HTMLAttributes<HTMLDivElement>
   title: string;
   items: SideMenuItem[];
   defaultOpen?: boolean;
+  indicator?: ReactNode;
 }
 
 /** 사이드 메뉴 접이식 섹션: 제목 클릭으로 펼침/접힘 */
-export function SideMenuCollapsible({ title, items, defaultOpen = true, className = '', ...props }: SideMenuCollapsibleProps) {
+export function SideMenuCollapsible({ title, items, defaultOpen = true, indicator, className = '', ...props }: SideMenuCollapsibleProps) {
   const [open, setOpen] = useState(defaultOpen);
 
   return (
@@ -113,7 +115,7 @@ export function SideMenuCollapsible({ title, items, defaultOpen = true, classNam
         className='flex items-center justify-between rounded-2xs px-6xs py-6xs text-label5-semibold text-label-strong transition-colors hover:bg-fill-footer-gray'
       >
         {title}
-        {open ? <ChevronUp size={14} aria-hidden /> : <ChevronDown size={14} aria-hidden />}
+        {indicator ? <span aria-hidden className={open ? '' : 'rotate-180'}>{indicator}</span> : open ? <ChevronUp size={14} aria-hidden /> : <ChevronDown size={14} aria-hidden />}
       </button>
       {open && items.map((item) => <MenuItemButton key={item.label} item={item} />)}
     </div>

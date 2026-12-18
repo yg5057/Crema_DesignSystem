@@ -1,6 +1,6 @@
 'use client';
 
-import { HTMLAttributes } from 'react';
+import { HTMLAttributes, ReactNode } from 'react';
 import { Bell, CircleUserRound } from 'lucide-react';
 import { Badge, Button } from '@/components/atoms';
 
@@ -20,14 +20,17 @@ export interface GnbProps extends HTMLAttributes<HTMLElement> {
   showMenu?: boolean;
   onLogin?: () => void;
   onMenuClick?: () => void;
+  homeHref?: string;
+  notificationIcon?: ReactNode;
+  profileIcon?: ReactNode;
 }
 
 /** 글로벌 내비게이션 바 */
-export function Gnb({ user, promo, compact = false, showMenu = true, onLogin, onMenuClick, className = '', ...props }: GnbProps) {
+export function Gnb({ user, promo, compact = false, showMenu = true, onLogin, onMenuClick, homeHref = '#', notificationIcon, profileIcon, className = '', ...props }: GnbProps) {
   return (
     <header className={`flex h-7xl w-full items-center justify-between border-b-sm border-line-subtler bg-fill-white px-xl ${className}`} {...props}>
       <div className='flex items-center gap-3xs'>
-        <a href='#' className='inline-flex items-center gap-5xs' aria-label='Crema 홈'>
+        <a href={homeHref} className='inline-flex items-center gap-5xs' aria-label='Crema 홈'>
           <img src='/assets/img/Crema_logoSet-08.png' alt='' className='h-2xs w-auto' aria-hidden />
           {!compact && <img src='/assets/img/Crema_logoSet-10.png' alt='Crema' className='h-3xs w-auto' />}
         </a>
@@ -59,10 +62,10 @@ export function Gnb({ user, promo, compact = false, showMenu = true, onLogin, on
         {user ? (
           <>
             <button type='button' aria-label='알림' className='text-fill-light transition-colors hover:text-label-subtle'>
-              <Bell size={20} />
+              {notificationIcon ?? <Bell size={20} />}
             </button>
             <span className='inline-flex items-center gap-5xs'>
-              <CircleUserRound size={24} className='text-fill-light' aria-hidden />
+              {profileIcon ?? <CircleUserRound size={24} className='text-fill-light' aria-hidden />}
               {!compact && (
                 <>
                   <span className='text-label4-semibold text-label-strong'>{user.name}</span>

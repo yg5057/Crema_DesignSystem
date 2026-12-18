@@ -1,6 +1,7 @@
 'use client';
 
 import { ChevronsLeft, ChevronsRight } from 'lucide-react';
+import { ReactNode } from 'react';
 
 export interface PaginationProps {
   /** 현재 페이지 (1부터 시작) */
@@ -10,9 +11,10 @@ export interface PaginationProps {
   /** 한 번에 표시할 페이지 수 */
   windowSize?: number;
   className?: string;
+  nextIcon?: ReactNode;
 }
 
-export function Pagination({ page, totalPages, onChange, windowSize = 5, className = '' }: PaginationProps) {
+export function Pagination({ page, totalPages, onChange, windowSize = 5, className = '', nextIcon }: PaginationProps) {
   const windowStart = Math.floor((page - 1) / windowSize) * windowSize + 1;
   const windowEnd = Math.min(windowStart + windowSize - 1, totalPages);
   const pages = Array.from({ length: windowEnd - windowStart + 1 }, (_, i) => windowStart + i);
@@ -28,7 +30,7 @@ export function Pagination({ page, totalPages, onChange, windowSize = 5, classNa
           onClick={() => onChange?.(windowStart - 1)}
           className='inline-flex h-md w-md items-center justify-center rounded-circle text-label-subtle transition-colors hover:bg-fill-input-gray'
         >
-          <ChevronsLeft size={16} />
+          {nextIcon ? <span className='rotate-180' aria-hidden>{nextIcon}</span> : <ChevronsLeft size={16} />}
         </button>
       )}
       {pages.map((p) => (
@@ -51,7 +53,7 @@ export function Pagination({ page, totalPages, onChange, windowSize = 5, classNa
           onClick={() => onChange?.(windowEnd + 1)}
           className='inline-flex h-md w-md items-center justify-center rounded-circle text-label-subtle transition-colors hover:bg-fill-input-gray'
         >
-          <ChevronsRight size={16} />
+          {nextIcon ?? <ChevronsRight size={16} />}
         </button>
       )}
     </nav>
