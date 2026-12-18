@@ -8,6 +8,14 @@ const config: StorybookConfig = {
     options: {},
   },
   staticDirs: ["../public"],
+  webpackFinal: async (webpackConfig) => {
+    // Harness artifacts and Next build output must not trigger Storybook rebuilds.
+    webpackConfig.watchOptions = {
+      ...webpackConfig.watchOptions,
+      ignored: /[\\/](node_modules|\.git|\.next|storybook-static|harness)[\\/]/,
+    };
+    return webpackConfig;
+  },
 };
 
 export default config;

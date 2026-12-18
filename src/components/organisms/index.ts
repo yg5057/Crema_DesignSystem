@@ -5,6 +5,7 @@ export { EmptyState, type EmptyStateProps } from './EmptyState';
 export { NotFound, type NotFoundProps } from './NotFound';
 export { ReviewList, ReviewItem, type ReviewListProps, type ReviewItemProps, type Review } from './ReviewList';
 export { ProfileCard, type ProfileCardProps } from './ProfileCard';
+export { Modal, type ModalProps } from './Modal';
 export {
   SideMenu,
   SideMenuProfile,

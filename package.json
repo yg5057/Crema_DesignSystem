@@ -2,12 +2,20 @@
   "name": "crema-design-system",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "npm@11.19.1",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "harness": "tsc --noEmit && playwright test",
+    "harness:ui": "playwright test",
+    "harness:baseline": "playwright test --grep \"visual regression\" --update-snapshots=missing",
+    "harness:full": "npm run build && npm run build-storybook -- --quiet && npm run harness"
   },
   "dependencies": {
     "lucide-react": "^1.24.0",
@@ -19,6 +27,8 @@
     "webpack": "5.98.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@storybook/addon-essentials": "^8.6.14",
     "@storybook/nextjs": "^8.6.14",
     "@storybook/react": "^8.6.14",

@@ -9,13 +9,24 @@ Figma Variables에서 내보낸 토큰(`tokens/*.csv`)을 Tailwind CSS 유틸리
 
 ```bash
 # 1. 의존성 설치
-npm install
+npm ci
 
 # 2. Next.js 데모 페이지 (http://localhost:3000)
 npm run dev
 
 # 3. Storybook — 토큰 문서 & 컴포넌트 (http://localhost:6006)
 npm run storybook
+```
+
+## Frontend Harness
+
+Figma·HTML 초안을 Crema UI로 변환하거나 신규 화면을 만드는 워크플로와 자동 검증을 제공한다. [하네스 가이드](harness/README.md) 및 [컴포넌트 매핑](harness/registry.md)을 참조한다.
+
+Windows·macOS에서 같은 하네스를 사용한다. Node.js 24.22.2 기준으로 검증하며 Mac 최초 설치는 하네스 가이드의 macOS 절차를 따른다.
+
+```bash
+npx playwright install chromium
+npm run harness
 ```
 
 ## GitHub에 올리기
