@@ -26,7 +26,7 @@ test('MentorSearch PC search, field and topic filters, sorting and pagination', 
 
   await filters.getByRole('button', { name: '직무 전환', exact: true }).click();
   await filters.getByRole('button', { name: '디자인', exact: true }).click();
-  const sort = page.getByRole('button', { name: '정렬' });
+  const sort = page.getByRole('button', { name: /^정렬/ });
   await sort.click();
   await page.getByRole('option', { name: '별점순' }).click();
   await expect(sort).toHaveText('별점순');
@@ -97,7 +97,14 @@ for (const { name, width, height } of [
     await page.setViewportSize({ width, height });
     await page.goto(story);
     await expect(page.getByRole('article').first()).toBeVisible();
-    const { violations } = await new AxeBuilder({ page }).include('#storybook-root').withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
-    expect(violations.flatMap(({ id, nodes }) => nodes.map(({ target }) => ({ id, target })))).toEqual([]);
+    for (const open of [false, true]) {
+      if (open) await page.getByRole('button', { name: /^정렬/ }).click();
+      const { violations } = await new AxeBuilder({ page }).include('#storybook-root').withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+      expect(violations.flatMap(({ id, nodes }) => nodes.map(({ target }) => ({ id, target })))).toEqual([]);
+    }
+    const sort = page.getByRole('button', { name: /^정렬/ });
+    await page.keyboard.press('Escape');
+    await expect(sort).toHaveAttribute('aria-expanded', 'false');
+    await expect(sort).toBeFocused();
   });
 }

@@ -31,7 +31,7 @@ export function Select({ options, value, onChange, placeholder = '-', className 
       <button
         ref={trigger}
         type='button'
-        aria-label={label}
+        aria-label={label ? `${label} ${selected?.label ?? placeholder}` : undefined}
         aria-haspopup='listbox'
         aria-expanded={open}
         aria-controls={open ? listId : undefined}
